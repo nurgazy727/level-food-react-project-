@@ -1,0 +1,45 @@
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.card img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.card p {
+    color: rgb(0, 0, 0);
+    background-color: white;
+}
+.card h3 {
+    color: rgb(0, 0, 0);
+    background-color: white;
+}
+
+.bttn {
+    background-color: white;
+    gap: 10px;
+}
+
+.bttn button:first-child{
+    background-color: #E23636;
+    color: white;
+    padding: 8px 26px;
+    border: none;
+    border-radius: 10px;
+    margin-right: 5px;
+}
+
+.bttn button:last-child {
+    background-color: white;
+    color: #E23636;
+    border: none;
+    border: 1px solid #E23636;
+    padding: 8px 25px;
+    border-radius: 10px;
+    margin-left: 5px;
+}

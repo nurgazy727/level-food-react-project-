@@ -1,0 +1,60 @@
+.header {
+    border-bottom: 1px solid #ffffff;
+}
+
+.desctop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0px;
+}
+
+.link {
+    text-decoration: none;
+}
+
+.ccc {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+
+.nav {
+    display: flex;
+    gap: 30px;
+}
+
+.desctop button {
+    background-color: #E31E24;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+
+.mobide {
+    display: none;
+}
+
+.mobide button {
+    background-color: #E31E24;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 20px;
+}
+
+@media (max-width: 600px) {
+    .desctop {
+        display: none;
+    }
+
+    .mobide {
+        display: flex;
+        padding: 15px 10px; 
+        justify-content: space-between;
+    }
+
+    .mobide img {
+        width: 140px;
+    }
+}
