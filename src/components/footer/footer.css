@@ -1,0 +1,28 @@
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid white;
+}
+
+.footer img {
+    width: 99px;
+    height: 124px;
+}
+
+.ltext {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    color: white;
+    text-decoration: none;
+}
+
+.rtext {
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    text-align: end;
+    color: white;
+    text-decoration: none;
+}
