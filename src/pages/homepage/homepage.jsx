@@ -8,7 +8,7 @@ import s4c1img from '../../img/s4c1img.png'
 import s4c2img from '../../img/s4c2img.png'
 import s6img from '../../img/master.png'
 import s7img1 from '../../img/map.png'
-import s7img2 from '../../img/lfl.png'
+import s7img2 from '../../img/llfl.png'
 
 
 function HomePage() {
