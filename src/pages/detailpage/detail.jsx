@@ -8,7 +8,7 @@ import { useState } from 'react';
 function DetailPage({ AddToCart }) {
 
     const { id } = useParams()
-    const finedProduct = product.find((item) => item.id == id )
+    const finedProduct = product.find((item) => item.id === id )
     const [count, setCount] = useState(1)
 
     function handleBuy() {
