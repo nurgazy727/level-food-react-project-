@@ -6,6 +6,7 @@ import DetailPage from './pages/detailpage/detail';
 import HomePage from './pages/homepage/homepage';
 import { Route, Routes } from 'react-router-dom'
 import CartPage from './pages/cartpage/cartpage';
+import Footer from './components/footer/footer';
 
 function App() {
 
@@ -33,6 +34,7 @@ function App() {
         <Route path='/detail/:id' element={<DetailPage AddToCart={AddToCart} />} />
         <Route path='/cart' element={<CartPage cart={cart} />} />
       </Routes>
+      <Footer />
     </div>
   )
 }
