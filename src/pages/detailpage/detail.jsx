@@ -1,6 +1,6 @@
 import './detail.css'
 import { useParams } from 'react-router-dom';
-import { product } from '../../data'; 
+import { product } from '../../data';
 import Card from '../../components/card/card';
 import { useState } from 'react';
 
@@ -8,7 +8,9 @@ import { useState } from 'react';
 function DetailPage({ AddToCart }) {
 
     const { id } = useParams()
-    const finedProduct = product.find((item) => item.id === id )
+    const changeType = Number(id)
+
+    const finedProduct = product.find((item) => item.id === changeType)
     const [count, setCount] = useState(1)
 
     function handleBuy() {
@@ -16,7 +18,7 @@ function DetailPage({ AddToCart }) {
         alert("Товар добавлен в корзину")
     }
 
-    return(
+    return (
         <div className='detail'>
             <div className='detailCont'>
                 <img src={finedProduct.image} alt="" />
@@ -33,7 +35,7 @@ function DetailPage({ AddToCart }) {
                             <span>{count}</span>
                             <button onClick={() => setCount(count + 1)}>+</button>
                         </div>
-                        
+
                     </div>
                 </div>
             </div>
