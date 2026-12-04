@@ -43,3 +43,12 @@
     border-radius: 10px;
     margin-left: 5px;
 }
+
+@media (max-width: 600px) {
+    .bttn button:last-child {
+        padding: 6px 18px;
+    }
+    .bttn button:first-child {
+        padding: 6px 19px;
+    }
+}

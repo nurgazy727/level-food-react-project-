@@ -49,7 +49,7 @@ function HomePage() {
 
             <div className='s3'>
                 <div className='Title'>
-                    <h2>Товары</h2>
+                    <NavLink >Товары</NavLink>
                     <NavLink>Смотреть все</NavLink>
                 </div>
                 <div className='product-item'>

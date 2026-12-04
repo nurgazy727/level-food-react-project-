@@ -7,6 +7,7 @@ function Card({ data }) {
 
 
     return(
+
         <div className='card'>
             <img src={data.image} alt="" />
             <h3>{data.name}</h3>

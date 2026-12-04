@@ -24,3 +24,16 @@
     border: none;
     border-radius: 20px;
 }
+
+@media (max-width:600px) {
+    .cart-main {
+        padding: 4px 30px;
+    }
+    .cart-item {
+        display: flex;
+        flex-direction: column;
+    }
+    .cart-item div {
+        text-align: center
+    }
+}

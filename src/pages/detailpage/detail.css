@@ -67,3 +67,31 @@
 }
 
 
+@media (max-width: 600px) {
+    .detailCont {
+        flex-direction: column;
+        padding: 20px 30px;
+    }
+    .detailCont img {
+        width: 100%;
+    }
+
+    .blockR{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .desc {
+        display: flex;
+        gap: 23px;
+    }
+
+    .bottom-block{
+        padding: 0px 30px;
+    }
+    .grid {
+        grid-template-columns: 1fr
+    };
+}

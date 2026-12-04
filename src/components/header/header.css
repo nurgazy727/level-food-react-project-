@@ -39,8 +39,25 @@
 .mobide button {
     background-color: #E31E24;
     border: none;
-    padding: 10px 30px;
+    padding: 4px 13px;
     border-radius: 20px;
+}
+
+.numb {
+    background-color: #E31E24;
+    border-radius: 90px;    
+    padding: 1px 7px;
+    position: absolute;
+    left: 25px;
+    bottom: 20px;
+}
+
+.ct {
+    text-decoration: none;
+    position: relative;
+    width: 32px;
+    height: 30px;
+    padding: 5px;
 }
 
 @media (max-width: 700px) {
