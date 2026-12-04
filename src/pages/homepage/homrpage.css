@@ -166,6 +166,7 @@
     }
     .Title{
         justify-content: space-around;
+        text-decoration: none;
     }
     .product-item {
         grid-template-columns: 1fr;
