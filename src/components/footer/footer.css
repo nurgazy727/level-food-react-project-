@@ -30,3 +30,22 @@
     text-decoration: none;
     margin-top: 15px;
 }
+
+@media (max-width: 600px) {
+    .footer {
+        padding: 0px 30px;
+    }
+
+    .ltext{
+        font-size: 13px;
+        gap: 10px;
+    }
+    .rtext{
+        font-size: 13px;
+        gap: 10px;
+    }
+    .footer img {
+        width: 80px;
+        height: 90px;
+    }
+}
